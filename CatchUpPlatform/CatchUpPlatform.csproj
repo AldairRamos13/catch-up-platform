@@ -24,7 +24,7 @@
     </ItemGroup>
 
     <ItemGroup>
-      <Folder Include="Shared\Infrastructure\" />
+      <Folder Include="Shared\Infrastructure\Persistence\EFC\Configuration\" />
     </ItemGroup>
 
 </Project>
