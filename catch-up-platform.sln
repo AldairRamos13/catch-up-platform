@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CatchUpPlatform", "CatchUpPlatform\CatchUpPlatform.csproj", "{6BEDF16E-1EF7-40EA-BD12-29F4928EC9BF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6BEDF16E-1EF7-40EA-BD12-29F4928EC9BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6BEDF16E-1EF7-40EA-BD12-29F4928EC9BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6BEDF16E-1EF7-40EA-BD12-29F4928EC9BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6BEDF16E-1EF7-40EA-BD12-29F4928EC9BF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
